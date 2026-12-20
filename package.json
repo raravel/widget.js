@@ -8,7 +8,7 @@
 		"name": "raravel",
 		"email": "youn@tree-some.dev"
 	},
-	"license": "MIT",
+	"license": "SEE LICENSE IN LICENSE",
 	"scripts": {
 		"dev": "vite",
 		"lint": "eslint src/**/*",
